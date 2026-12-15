@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciclo de Metas: política de privacidade</title>
+<style>
+    body { max-width: 760px; margin: 40px auto; padding: 0 20px; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #222; }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    h2 { font-size: 19px; margin-top: 32px; }
+    .data { color: #666; margin-top: 0; }
+    li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<h1>Ciclo de Metas: política de privacidade</h1>
+<p class="data">Última atualização: 15 de dezembro de 2026</p>
+
+<p>O Ciclo de Metas é uma extensão para o Google Chrome que acrescenta uma página de ciclo de estudos ao site do Tec Concursos. É uma extensão independente e não oficial, sem ligação com o Tec Concursos.</p>
+
+<p><strong>Resumo:</strong> o Ciclo de Metas não envia nenhum dado ao desenvolvedor nem a terceiros. Não há anúncios, análise de uso nem rastreamento. Tudo fica no seu navegador e na sua conta do Chrome.</p>
+
+<h2>O que a extensão guarda</h2>
+<ul>
+    <li>As matérias do seu ciclo, a ordem, os nomes que você dá a elas, as metas, as questões e o peso de cada matéria na prova, as matérias marcadas como "estou ruim" e as suas opções.</li>
+    <li>O tempo de estudo de cada matéria por dia, os salvamentos de tempo e os ciclos concluídos.</li>
+    <li>O estado do temporizador, para ele continuar se você trocar de página.</li>
+    <li>A trilha de estudo, quando você a usa: as matérias na ordem escolhida, o tempo de cada bloco, o intervalo entre elas e o andamento.</li>
+    <li>Quando você usa o ajuste pelo acerto, uma cópia do número de questões resolvidas e acertadas em cada caderno, para comparar um ciclo com o outro.</li>
+</ul>
+
+<h2>Onde os dados ficam</h2>
+<ul>
+    <li><strong>No seu navegador</strong> (armazenamento local da extensão).</li>
+    <li><strong>Na sua conta do Chrome:</strong> as configurações (matérias, metas, opções) são copiadas para o armazenamento sincronizado do Chrome (<code>chrome.storage.sync</code>). Assim elas voltam se os dados locais forem apagados. Essa cópia segue as regras de sincronização do Google e não fica acessível ao desenvolvedor.</li>
+    <li><strong>Nos seus arquivos:</strong> o backup automático semanal (arquivo JSON) e os CSV que você exporta são gravados na sua pasta Downloads. Você pode desligar o backup automático em Ajustes.</li>
+</ul>
+
+<h2>Comunicação com o Tec Concursos</h2>
+<p>A extensão só roda nas páginas de <code>tecconcursos.com.br</code>. Quando você pede, ela consulta o próprio site do Tec Concursos, com a sessão que você já tem aberta nele, para:</p>
+<ul>
+    <li>listar as suas pastas e os seus cadernos, para montar o ciclo pelos cadernos;</li>
+    <li>ler quantas questões você resolveu e acertou em cada caderno, para ajustar as metas.</li>
+</ul>
+<p>Essas informações são usadas só para mostrar e calcular o seu ciclo, no seu navegador. A extensão não lê nem guarda a sua senha. Ela também não altera nada na sua conta do Tec Concursos.</p>
+
+<h2>O que a extensão não faz</h2>
+<ul>
+    <li>Não envia dados para servidores do desenvolvedor ou de terceiros.</li>
+    <li>Não vende, não compartilha e não transfere dados de usuários.</li>
+    <li>Não usa os dados para publicidade, análise de crédito ou qualquer finalidade além do ciclo de estudos.</li>
+    <li>Não carrega código de fora do pacote da extensão.</li>
+</ul>
+
+<h2>Permissões</h2>
+<ul>
+    <li><strong>storage:</strong> guardar os dados descritos acima.</li>
+    <li><strong>alarms:</strong> salvar o tempo no horário em que o temporizador termina e começar a próxima matéria da trilha no fim do intervalo, mesmo com o site fechado.</li>
+    <li><strong>notifications:</strong> avisar o fim do temporizador, as pausas do Pomodoro e o andamento da trilha de estudo.</li>
+    <li><strong>downloads:</strong> gravar o backup e o CSV na pasta Downloads.</li>
+</ul>
+
+<h2>Como apagar os seus dados</h2>
+<p>Ao remover a extensão do Chrome, os dados locais são apagados. A cópia das configurações na sua conta do Chrome pode ser apagada nas configurações de sincronização do Chrome. Os arquivos de backup e CSV ficam na pasta Downloads até você apagá-los.</p>
+
+<h2>Mudanças nesta política</h2>
+<p>Se esta política mudar, a data no topo será atualizada.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas sobre privacidade: <a href="mailto:robson@labresumos.com.br">robson@labresumos.com.br</a></p>
+</body>
+</html>
